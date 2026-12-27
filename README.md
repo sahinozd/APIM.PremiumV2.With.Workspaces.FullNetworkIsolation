@@ -1,5 +1,7 @@
 # Sealing the Gateway, minimal working sample
 
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sahinozd)
+
 A self-contained, deployable extraction of the Bicep behind ["Sealing the Gateway"](https://sahinozdemir.nl) (part 2 of the Azure API Management v2 series, following [part 1](https://sahinozdemir.nl/deploying-azure-api-management-v2-with-vnet-injection-workspaces-and-a-workspace-gateway-the-parts-nobody-documented/)):
 
 - API Management v2 (PremiumV2), **main gateway in Internal mode**, no public inbound of its own
@@ -196,3 +198,7 @@ az group delete -n "rg-<hip_organization_name>-network-<hip_do_environmentletter
 
 - [Part 1: VNet injection, workspaces & the workspace gateway](https://sahinozdemir.nl/deploying-azure-api-management-v2-with-vnet-injection-workspaces-and-a-workspace-gateway-the-parts-nobody-documented/)
 - [Part 2: Sealing the gateway (this sample's source article)](https://sahinozdemir.nl/sealing-the-gateway-taking-api-management-v2-with-workspace-gateways-fully-private-behind-a-waf-part-2/)
+
+## ☕ Support
+
+If you find this project useful, consider [buying me a coffee](https://ko-fi.com/sahinozd). It helps keep the project maintained.
